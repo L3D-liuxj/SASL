@@ -1,0 +1,9 @@
+numpy==2.2.5
+scipy==1.15.2
+scikit-learn==1.7.2
+pandas==2.3.3
+laspy==2.7.0
+lazrs==0.8.2
+PyYAML
+matplotlib==3.10.9
+tqdm
